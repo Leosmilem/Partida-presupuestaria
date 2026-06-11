@@ -1,0 +1,37 @@
+CREATE TABLE contratista (
+    contratista_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    nombre_empresa VARCHAR(255) NOT NULL,
+    nacionalidad VARCHAR(50) NOT NULL,
+    organismo_subordinacion VARCHAR(150),
+    domicilio_legal_calle VARCHAR(200),
+    municipio VARCHAR(100),
+    provincia VARCHAR(100),
+    codigo_reeup VARCHAR(50) UNIQUE,
+    codigo_nit VARCHAR(50) UNIQUE,
+    cuenta_bancaria_cup VARCHAR(30),
+    banco_nombre VARCHAR(100),
+    banco_agencia VARCHAR(100),
+    banco_direccion VARCHAR(200),
+    representante_legal_nombre VARCHAR(150),
+    representante_legal_cargo VARCHAR(100),
+    resolucion_autorizacion VARCHAR(50),
+    fecha_resolucion DATE,
+    director_general_nombre VARCHAR(150),
+    director_general_cargo VARCHAR(100),
+    telefono_contacto VARCHAR(30),
+    email_contacto VARCHAR(255),
+    estado_activo BOOLEAN DEFAULT TRUE,
+    fecha_creacion TIMESTAMP DEFAULT NOW(),
+    fecha_actualizacion TIMESTAMP DEFAULT NOW(),
+    observaciones TEXT
+);
+
+CREATE INDEX idx_contratista_provincia ON contratista(provincia);
+CREATE INDEX idx_contratista_reeup ON contratista(codigo_reeup);
+CREATE INDEX idx_contratista_nit ON contratista(codigo_nit);
+
+
+
+
+
+

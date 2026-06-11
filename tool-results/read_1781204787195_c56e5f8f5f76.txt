@@ -1,0 +1,2002 @@
+    35→✓ Compiled in 142ms
+    36→ GET / 200 in 33ms (compile: 3ms, render: 29ms)
+    37→ GET / 200 in 26ms (compile: 3ms, render: 23ms)
+    38→ GET / 200 in 158ms (compile: 52ms, render: 107ms)
+    39→ GET / 200 in 35ms (compile: 3ms, render: 32ms)
+    40→ GET / 200 in 32ms (compile: 3ms, render: 29ms)
+    41→ GET / 200 in 32ms (compile: 2ms, render: 30ms)
+    42→✓ Compiled in 50ms
+    43→✓ Compiled in 80ms
+    44→ GET / 200 in 122ms (compile: 40ms, render: 82ms)
+    45→ GET / 200 in 34ms (compile: 3ms, render: 31ms)
+    46→ GET / 200 in 28ms (compile: 1895µs, render: 26ms)
+    47→ GET / 200 in 26ms (compile: 1615µs, render: 24ms)
+    48→ GET / 200 in 30ms (compile: 2ms, render: 28ms)
+    49→ GET / 200 in 28ms (compile: 2ms, render: 25ms)
+    50→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+    51→Module not found: Can't resolve './BackButton'
+    52→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+    53→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+    54→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+    55→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+    56→ [90m 10 |[39m
+    57→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+    58→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+    59→
+    60→
+    61→
+    62→Import traces:
+    63→  Client Component Browser:
+    64→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+    65→    ./src/app/page.tsx [Client Component Browser]
+    66→    ./src/app/page.tsx [Server Component]
+    67→
+    68→  Client Component SSR:
+    69→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+    70→    ./src/app/page.tsx [Client Component SSR]
+    71→    ./src/app/page.tsx [Server Component]
+    72→
+    73→https://nextjs.org/docs/messages/module-not-found
+    74→
+    75→
+    76→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+    77→Module not found: Can't resolve './BackButton'
+    78→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+    79→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+    80→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+    81→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+    82→ [90m 10 |[39m
+    83→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+    84→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+    85→
+    86→
+    87→
+    88→Import traces:
+    89→  Client Component Browser:
+    90→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+    91→    ./src/app/page.tsx [Client Component Browser]
+    92→    ./src/app/page.tsx [Server Component]
+    93→
+    94→  Client Component SSR:
+    95→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+    96→    ./src/app/page.tsx [Client Component SSR]
+    97→    ./src/app/page.tsx [Server Component]
+    98→
+    99→https://nextjs.org/docs/messages/module-not-found
+   100→
+   101→
+   102→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   103→Module not found: Can't resolve './BackButton'
+   104→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   105→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   106→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   107→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   108→ [90m 10 |[39m
+   109→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   110→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   111→
+   112→
+   113→
+   114→Import traces:
+   115→  Client Component Browser:
+   116→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   117→    ./src/app/page.tsx [Client Component Browser]
+   118→    ./src/app/page.tsx [Server Component]
+   119→
+   120→  Client Component SSR:
+   121→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   122→    ./src/app/page.tsx [Client Component SSR]
+   123→    ./src/app/page.tsx [Server Component]
+   124→
+   125→https://nextjs.org/docs/messages/module-not-found
+   126→
+   127→
+   128→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   129→Module not found: Can't resolve './BackButton'
+   130→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   131→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   132→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   133→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   134→ [90m 10 |[39m
+   135→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   136→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   137→
+   138→
+   139→
+   140→Import traces:
+   141→  Client Component Browser:
+   142→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   143→    ./src/app/page.tsx [Client Component Browser]
+   144→    ./src/app/page.tsx [Server Component]
+   145→
+   146→  Client Component SSR:
+   147→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   148→    ./src/app/page.tsx [Client Component SSR]
+   149→    ./src/app/page.tsx [Server Component]
+   150→
+   151→https://nextjs.org/docs/messages/module-not-found
+   152→
+   153→
+   154→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   155→Module not found: Can't resolve './BackButton'
+   156→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   157→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   158→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   159→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   160→ [90m 10 |[39m
+   161→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   162→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   163→
+   164→
+   165→
+   166→Import traces:
+   167→  Client Component Browser:
+   168→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   169→    ./src/app/page.tsx [Client Component Browser]
+   170→    ./src/app/page.tsx [Server Component]
+   171→
+   172→  Client Component SSR:
+   173→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   174→    ./src/app/page.tsx [Client Component SSR]
+   175→    ./src/app/page.tsx [Server Component]
+   176→
+   177→https://nextjs.org/docs/messages/module-not-found
+   178→
+   179→
+   180→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   181→Module not found: Can't resolve './BackButton'
+   182→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   183→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   184→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   185→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   186→ [90m 10 |[39m
+   187→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   188→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   189→
+   190→
+   191→
+   192→Import traces:
+   193→  Client Component Browser:
+   194→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   195→    ./src/app/page.tsx [Client Component Browser]
+   196→    ./src/app/page.tsx [Server Component]
+   197→
+   198→  Client Component SSR:
+   199→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   200→    ./src/app/page.tsx [Client Component SSR]
+   201→    ./src/app/page.tsx [Server Component]
+   202→
+   203→https://nextjs.org/docs/messages/module-not-found
+   204→
+   205→
+   206→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   207→Module not found: Can't resolve './BackButton'
+   208→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   209→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   210→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   211→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   212→ [90m 10 |[39m
+   213→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   214→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   215→
+   216→
+   217→
+   218→Import traces:
+   219→  Client Component Browser:
+   220→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   221→    ./src/app/page.tsx [Client Component Browser]
+   222→    ./src/app/page.tsx [Server Component]
+   223→
+   224→  Client Component SSR:
+   225→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   226→    ./src/app/page.tsx [Client Component SSR]
+   227→    ./src/app/page.tsx [Server Component]
+   228→
+   229→https://nextjs.org/docs/messages/module-not-found
+   230→
+   231→
+   232→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   233→Module not found: Can't resolve './BackButton'
+   234→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   235→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   236→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   237→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   238→ [90m 10 |[39m
+   239→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   240→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   241→
+   242→
+   243→
+   244→Import traces:
+   245→  Client Component Browser:
+   246→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   247→    ./src/app/page.tsx [Client Component Browser]
+   248→    ./src/app/page.tsx [Server Component]
+   249→
+   250→  Client Component SSR:
+   251→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   252→    ./src/app/page.tsx [Client Component SSR]
+   253→    ./src/app/page.tsx [Server Component]
+   254→
+   255→https://nextjs.org/docs/messages/module-not-found
+   256→
+   257→
+   258→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   259→Module not found: Can't resolve './BackButton'
+   260→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   261→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   262→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   263→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   264→ [90m 10 |[39m
+   265→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   266→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   267→
+   268→
+   269→
+   270→Import traces:
+   271→  Client Component Browser:
+   272→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   273→    ./src/app/page.tsx [Client Component Browser]
+   274→    ./src/app/page.tsx [Server Component]
+   275→
+   276→  Client Component SSR:
+   277→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   278→    ./src/app/page.tsx [Client Component SSR]
+   279→    ./src/app/page.tsx [Server Component]
+   280→
+   281→https://nextjs.org/docs/messages/module-not-found
+   282→
+   283→
+   284→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   285→Module not found: Can't resolve './BackButton'
+   286→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   287→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   288→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   289→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   290→ [90m 10 |[39m
+   291→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   292→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   293→
+   294→
+   295→
+   296→Import traces:
+   297→  Client Component Browser:
+   298→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   299→    ./src/app/page.tsx [Client Component Browser]
+   300→    ./src/app/page.tsx [Server Component]
+   301→
+   302→  Client Component SSR:
+   303→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   304→    ./src/app/page.tsx [Client Component SSR]
+   305→    ./src/app/page.tsx [Server Component]
+   306→
+   307→https://nextjs.org/docs/messages/module-not-found
+   308→
+   309→
+   310→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   311→Module not found: Can't resolve './BackButton'
+   312→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   313→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   314→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   315→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   316→ [90m 10 |[39m
+   317→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   318→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   319→
+   320→
+   321→
+   322→Import traces:
+   323→  Client Component Browser:
+   324→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   325→    ./src/app/page.tsx [Client Component Browser]
+   326→    ./src/app/page.tsx [Server Component]
+   327→
+   328→  Client Component SSR:
+   329→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   330→    ./src/app/page.tsx [Client Component SSR]
+   331→    ./src/app/page.tsx [Server Component]
+   332→
+   333→https://nextjs.org/docs/messages/module-not-found
+   334→
+   335→
+   336→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   337→Module not found: Can't resolve './BackButton'
+   338→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   339→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   340→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   341→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   342→ [90m 10 |[39m
+   343→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   344→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   345→
+   346→
+   347→
+   348→Import traces:
+   349→  Client Component Browser:
+   350→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   351→    ./src/app/page.tsx [Client Component Browser]
+   352→    ./src/app/page.tsx [Server Component]
+   353→
+   354→  Client Component SSR:
+   355→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   356→    ./src/app/page.tsx [Client Component SSR]
+   357→    ./src/app/page.tsx [Server Component]
+   358→
+   359→https://nextjs.org/docs/messages/module-not-found
+   360→
+   361→
+   362→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   363→Module not found: Can't resolve './BackButton'
+   364→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   365→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   366→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   367→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   368→ [90m 10 |[39m
+   369→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   370→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   371→
+   372→
+   373→
+   374→Import traces:
+   375→  Client Component Browser:
+   376→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   377→    ./src/app/page.tsx [Client Component Browser]
+   378→    ./src/app/page.tsx [Server Component]
+   379→
+   380→  Client Component SSR:
+   381→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   382→    ./src/app/page.tsx [Client Component SSR]
+   383→    ./src/app/page.tsx [Server Component]
+   384→
+   385→https://nextjs.org/docs/messages/module-not-found
+   386→
+   387→
+   388→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   389→Module not found: Can't resolve './BackButton'
+   390→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   391→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   392→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   393→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   394→ [90m 10 |[39m
+   395→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   396→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   397→
+   398→
+   399→
+   400→Import traces:
+   401→  Client Component Browser:
+   402→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   403→    ./src/app/page.tsx [Client Component Browser]
+   404→    ./src/app/page.tsx [Server Component]
+   405→
+   406→  Client Component SSR:
+   407→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   408→    ./src/app/page.tsx [Client Component SSR]
+   409→    ./src/app/page.tsx [Server Component]
+   410→
+   411→https://nextjs.org/docs/messages/module-not-found
+   412→
+   413→
+   414→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   415→Module not found: Can't resolve './BackButton'
+   416→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   417→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   418→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   419→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   420→ [90m 10 |[39m
+   421→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   422→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   423→
+   424→
+   425→
+   426→Import traces:
+   427→  Client Component Browser:
+   428→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   429→    ./src/app/page.tsx [Client Component Browser]
+   430→    ./src/app/page.tsx [Server Component]
+   431→
+   432→  Client Component SSR:
+   433→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   434→    ./src/app/page.tsx [Client Component SSR]
+   435→    ./src/app/page.tsx [Server Component]
+   436→
+   437→https://nextjs.org/docs/messages/module-not-found
+   438→
+   439→
+   440→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   441→Module not found: Can't resolve './BackButton'
+   442→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   443→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   444→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   445→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   446→ [90m 10 |[39m
+   447→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   448→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   449→
+   450→
+   451→
+   452→Import traces:
+   453→  Client Component Browser:
+   454→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   455→    ./src/app/page.tsx [Client Component Browser]
+   456→    ./src/app/page.tsx [Server Component]
+   457→
+   458→  Client Component SSR:
+   459→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   460→    ./src/app/page.tsx [Client Component SSR]
+   461→    ./src/app/page.tsx [Server Component]
+   462→
+   463→https://nextjs.org/docs/messages/module-not-found
+   464→
+   465→
+   466→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   467→Module not found: Can't resolve './BackButton'
+   468→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   469→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   470→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   471→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   472→ [90m 10 |[39m
+   473→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   474→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   475→
+   476→
+   477→
+   478→Import traces:
+   479→  Client Component Browser:
+   480→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   481→    ./src/app/page.tsx [Client Component Browser]
+   482→    ./src/app/page.tsx [Server Component]
+   483→
+   484→  Client Component SSR:
+   485→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   486→    ./src/app/page.tsx [Client Component SSR]
+   487→    ./src/app/page.tsx [Server Component]
+   488→
+   489→https://nextjs.org/docs/messages/module-not-found
+   490→
+   491→
+   492→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   493→Module not found: Can't resolve './BackButton'
+   494→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   495→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   496→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   497→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   498→ [90m 10 |[39m
+   499→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   500→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   501→
+   502→
+   503→
+   504→Import traces:
+   505→  Client Component Browser:
+   506→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   507→    ./src/app/page.tsx [Client Component Browser]
+   508→    ./src/app/page.tsx [Server Component]
+   509→
+   510→  Client Component SSR:
+   511→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   512→    ./src/app/page.tsx [Client Component SSR]
+   513→    ./src/app/page.tsx [Server Component]
+   514→
+   515→https://nextjs.org/docs/messages/module-not-found
+   516→
+   517→
+   518→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   519→Module not found: Can't resolve './BackButton'
+   520→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   521→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   522→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   523→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   524→ [90m 10 |[39m
+   525→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   526→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   527→
+   528→
+   529→
+   530→Import traces:
+   531→  Client Component Browser:
+   532→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   533→    ./src/app/page.tsx [Client Component Browser]
+   534→    ./src/app/page.tsx [Server Component]
+   535→
+   536→  Client Component SSR:
+   537→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   538→    ./src/app/page.tsx [Client Component SSR]
+   539→    ./src/app/page.tsx [Server Component]
+   540→
+   541→https://nextjs.org/docs/messages/module-not-found
+   542→
+   543→
+   544→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   545→Module not found: Can't resolve './BackButton'
+   546→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   547→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   548→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   549→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   550→ [90m 10 |[39m
+   551→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   552→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   553→
+   554→
+   555→
+   556→Import traces:
+   557→  Client Component Browser:
+   558→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   559→    ./src/app/page.tsx [Client Component Browser]
+   560→    ./src/app/page.tsx [Server Component]
+   561→
+   562→  Client Component SSR:
+   563→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   564→    ./src/app/page.tsx [Client Component SSR]
+   565→    ./src/app/page.tsx [Server Component]
+   566→
+   567→https://nextjs.org/docs/messages/module-not-found
+   568→
+   569→
+   570→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   571→Module not found: Can't resolve './BackButton'
+   572→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   573→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   574→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   575→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   576→ [90m 10 |[39m
+   577→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   578→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   579→
+   580→
+   581→
+   582→Import traces:
+   583→  Client Component Browser:
+   584→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   585→    ./src/app/page.tsx [Client Component Browser]
+   586→    ./src/app/page.tsx [Server Component]
+   587→
+   588→  Client Component SSR:
+   589→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   590→    ./src/app/page.tsx [Client Component SSR]
+   591→    ./src/app/page.tsx [Server Component]
+   592→
+   593→https://nextjs.org/docs/messages/module-not-found
+   594→
+   595→
+   596→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   597→Module not found: Can't resolve './BackButton'
+   598→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   599→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   600→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   601→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   602→ [90m 10 |[39m
+   603→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   604→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   605→
+   606→
+   607→
+   608→Import traces:
+   609→  Client Component Browser:
+   610→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   611→    ./src/app/page.tsx [Client Component Browser]
+   612→    ./src/app/page.tsx [Server Component]
+   613→
+   614→  Client Component SSR:
+   615→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   616→    ./src/app/page.tsx [Client Component SSR]
+   617→    ./src/app/page.tsx [Server Component]
+   618→
+   619→https://nextjs.org/docs/messages/module-not-found
+   620→
+   621→
+   622→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   623→Module not found: Can't resolve './BackButton'
+   624→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   625→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   626→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   627→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   628→ [90m 10 |[39m
+   629→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   630→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   631→
+   632→
+   633→
+   634→Import traces:
+   635→  Client Component Browser:
+   636→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   637→    ./src/app/page.tsx [Client Component Browser]
+   638→    ./src/app/page.tsx [Server Component]
+   639→
+   640→  Client Component SSR:
+   641→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   642→    ./src/app/page.tsx [Client Component SSR]
+   643→    ./src/app/page.tsx [Server Component]
+   644→
+   645→https://nextjs.org/docs/messages/module-not-found
+   646→
+   647→
+   648→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   649→Module not found: Can't resolve './BackButton'
+   650→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   651→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   652→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   653→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   654→ [90m 10 |[39m
+   655→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   656→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   657→
+   658→
+   659→
+   660→Import traces:
+   661→  Client Component Browser:
+   662→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   663→    ./src/app/page.tsx [Client Component Browser]
+   664→    ./src/app/page.tsx [Server Component]
+   665→
+   666→  Client Component SSR:
+   667→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   668→    ./src/app/page.tsx [Client Component SSR]
+   669→    ./src/app/page.tsx [Server Component]
+   670→
+   671→https://nextjs.org/docs/messages/module-not-found
+   672→
+   673→
+   674→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   675→Module not found: Can't resolve './BackButton'
+   676→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   677→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   678→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   679→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   680→ [90m 10 |[39m
+   681→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   682→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   683→
+   684→
+   685→
+   686→Import traces:
+   687→  Client Component Browser:
+   688→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   689→    ./src/app/page.tsx [Client Component Browser]
+   690→    ./src/app/page.tsx [Server Component]
+   691→
+   692→  Client Component SSR:
+   693→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   694→    ./src/app/page.tsx [Client Component SSR]
+   695→    ./src/app/page.tsx [Server Component]
+   696→
+   697→https://nextjs.org/docs/messages/module-not-found
+   698→
+   699→
+   700→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   701→Module not found: Can't resolve './BackButton'
+   702→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   703→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   704→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   705→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   706→ [90m 10 |[39m
+   707→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   708→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   709→
+   710→
+   711→
+   712→Import traces:
+   713→  Client Component Browser:
+   714→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   715→    ./src/app/page.tsx [Client Component Browser]
+   716→    ./src/app/page.tsx [Server Component]
+   717→
+   718→  Client Component SSR:
+   719→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   720→    ./src/app/page.tsx [Client Component SSR]
+   721→    ./src/app/page.tsx [Server Component]
+   722→
+   723→https://nextjs.org/docs/messages/module-not-found
+   724→
+   725→
+   726→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   727→Module not found: Can't resolve './BackButton'
+   728→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   729→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   730→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   731→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   732→ [90m 10 |[39m
+   733→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   734→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   735→
+   736→
+   737→
+   738→Import traces:
+   739→  Client Component Browser:
+   740→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   741→    ./src/app/page.tsx [Client Component Browser]
+   742→    ./src/app/page.tsx [Server Component]
+   743→
+   744→  Client Component SSR:
+   745→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   746→    ./src/app/page.tsx [Client Component SSR]
+   747→    ./src/app/page.tsx [Server Component]
+   748→
+   749→https://nextjs.org/docs/messages/module-not-found
+   750→
+   751→
+   752→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   753→Module not found: Can't resolve './BackButton'
+   754→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   755→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   756→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   757→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   758→ [90m 10 |[39m
+   759→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   760→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   761→
+   762→
+   763→
+   764→Import traces:
+   765→  Client Component Browser:
+   766→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   767→    ./src/app/page.tsx [Client Component Browser]
+   768→    ./src/app/page.tsx [Server Component]
+   769→
+   770→  Client Component SSR:
+   771→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   772→    ./src/app/page.tsx [Client Component SSR]
+   773→    ./src/app/page.tsx [Server Component]
+   774→
+   775→https://nextjs.org/docs/messages/module-not-found
+   776→
+   777→
+   778→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   779→Module not found: Can't resolve './BackButton'
+   780→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   781→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   782→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   783→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   784→ [90m 10 |[39m
+   785→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   786→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   787→
+   788→
+   789→
+   790→Import traces:
+   791→  Client Component Browser:
+   792→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   793→    ./src/app/page.tsx [Client Component Browser]
+   794→    ./src/app/page.tsx [Server Component]
+   795→
+   796→  Client Component SSR:
+   797→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   798→    ./src/app/page.tsx [Client Component SSR]
+   799→    ./src/app/page.tsx [Server Component]
+   800→
+   801→https://nextjs.org/docs/messages/module-not-found
+   802→
+   803→
+   804→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   805→Module not found: Can't resolve './BackButton'
+   806→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   807→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   808→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   809→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   810→ [90m 10 |[39m
+   811→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   812→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   813→
+   814→
+   815→
+   816→Import traces:
+   817→  Client Component Browser:
+   818→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   819→    ./src/app/page.tsx [Client Component Browser]
+   820→    ./src/app/page.tsx [Server Component]
+   821→
+   822→  Client Component SSR:
+   823→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   824→    ./src/app/page.tsx [Client Component SSR]
+   825→    ./src/app/page.tsx [Server Component]
+   826→
+   827→https://nextjs.org/docs/messages/module-not-found
+   828→
+   829→
+   830→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   831→Module not found: Can't resolve './BackButton'
+   832→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   833→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   834→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   835→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   836→ [90m 10 |[39m
+   837→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   838→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   839→
+   840→
+   841→
+   842→Import traces:
+   843→  Client Component Browser:
+   844→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   845→    ./src/app/page.tsx [Client Component Browser]
+   846→    ./src/app/page.tsx [Server Component]
+   847→
+   848→  Client Component SSR:
+   849→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   850→    ./src/app/page.tsx [Client Component SSR]
+   851→    ./src/app/page.tsx [Server Component]
+   852→
+   853→https://nextjs.org/docs/messages/module-not-found
+   854→
+   855→
+   856→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   857→Module not found: Can't resolve './BackButton'
+   858→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   859→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   860→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   861→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   862→ [90m 10 |[39m
+   863→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   864→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   865→
+   866→
+   867→
+   868→Import traces:
+   869→  Client Component Browser:
+   870→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   871→    ./src/app/page.tsx [Client Component Browser]
+   872→    ./src/app/page.tsx [Server Component]
+   873→
+   874→  Client Component SSR:
+   875→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   876→    ./src/app/page.tsx [Client Component SSR]
+   877→    ./src/app/page.tsx [Server Component]
+   878→
+   879→https://nextjs.org/docs/messages/module-not-found
+   880→
+   881→
+   882→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   883→Module not found: Can't resolve './BackButton'
+   884→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   885→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   886→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   887→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   888→ [90m 10 |[39m
+   889→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   890→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   891→
+   892→
+   893→
+   894→Import traces:
+   895→  Client Component Browser:
+   896→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   897→    ./src/app/page.tsx [Client Component Browser]
+   898→    ./src/app/page.tsx [Server Component]
+   899→
+   900→  Client Component SSR:
+   901→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   902→    ./src/app/page.tsx [Client Component SSR]
+   903→    ./src/app/page.tsx [Server Component]
+   904→
+   905→https://nextjs.org/docs/messages/module-not-found
+   906→
+   907→
+   908→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   909→Module not found: Can't resolve './BackButton'
+   910→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   911→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   912→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   913→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   914→ [90m 10 |[39m
+   915→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   916→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   917→
+   918→
+   919→
+   920→Import traces:
+   921→  Client Component Browser:
+   922→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   923→    ./src/app/page.tsx [Client Component Browser]
+   924→    ./src/app/page.tsx [Server Component]
+   925→
+   926→  Client Component SSR:
+   927→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   928→    ./src/app/page.tsx [Client Component SSR]
+   929→    ./src/app/page.tsx [Server Component]
+   930→
+   931→https://nextjs.org/docs/messages/module-not-found
+   932→
+   933→
+   934→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   935→Module not found: Can't resolve './BackButton'
+   936→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   937→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   938→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   939→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   940→ [90m 10 |[39m
+   941→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   942→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   943→
+   944→
+   945→
+   946→Import traces:
+   947→  Client Component Browser:
+   948→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   949→    ./src/app/page.tsx [Client Component Browser]
+   950→    ./src/app/page.tsx [Server Component]
+   951→
+   952→  Client Component SSR:
+   953→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   954→    ./src/app/page.tsx [Client Component SSR]
+   955→    ./src/app/page.tsx [Server Component]
+   956→
+   957→https://nextjs.org/docs/messages/module-not-found
+   958→
+   959→
+   960→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   961→Module not found: Can't resolve './BackButton'
+   962→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   963→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   964→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   965→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   966→ [90m 10 |[39m
+   967→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   968→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   969→
+   970→
+   971→
+   972→Import traces:
+   973→  Client Component Browser:
+   974→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+   975→    ./src/app/page.tsx [Client Component Browser]
+   976→    ./src/app/page.tsx [Server Component]
+   977→
+   978→  Client Component SSR:
+   979→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+   980→    ./src/app/page.tsx [Client Component SSR]
+   981→    ./src/app/page.tsx [Server Component]
+   982→
+   983→https://nextjs.org/docs/messages/module-not-found
+   984→
+   985→
+   986→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+   987→Module not found: Can't resolve './BackButton'
+   988→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+   989→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+   990→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+   991→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+   992→ [90m 10 |[39m
+   993→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+   994→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+   995→
+   996→
+   997→
+   998→Import traces:
+   999→  Client Component Browser:
+  1000→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1001→    ./src/app/page.tsx [Client Component Browser]
+  1002→    ./src/app/page.tsx [Server Component]
+  1003→
+  1004→  Client Component SSR:
+  1005→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1006→    ./src/app/page.tsx [Client Component SSR]
+  1007→    ./src/app/page.tsx [Server Component]
+  1008→
+  1009→https://nextjs.org/docs/messages/module-not-found
+  1010→
+  1011→
+  1012→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1013→Module not found: Can't resolve './BackButton'
+  1014→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1015→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1016→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1017→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1018→ [90m 10 |[39m
+  1019→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1020→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1021→
+  1022→
+  1023→
+  1024→Import traces:
+  1025→  Client Component Browser:
+  1026→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1027→    ./src/app/page.tsx [Client Component Browser]
+  1028→    ./src/app/page.tsx [Server Component]
+  1029→
+  1030→  Client Component SSR:
+  1031→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1032→    ./src/app/page.tsx [Client Component SSR]
+  1033→    ./src/app/page.tsx [Server Component]
+  1034→
+  1035→https://nextjs.org/docs/messages/module-not-found
+  1036→
+  1037→
+  1038→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1039→Module not found: Can't resolve './BackButton'
+  1040→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1041→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1042→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1043→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1044→ [90m 10 |[39m
+  1045→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1046→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1047→
+  1048→
+  1049→
+  1050→Import traces:
+  1051→  Client Component Browser:
+  1052→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1053→    ./src/app/page.tsx [Client Component Browser]
+  1054→    ./src/app/page.tsx [Server Component]
+  1055→
+  1056→  Client Component SSR:
+  1057→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1058→    ./src/app/page.tsx [Client Component SSR]
+  1059→    ./src/app/page.tsx [Server Component]
+  1060→
+  1061→https://nextjs.org/docs/messages/module-not-found
+  1062→
+  1063→
+  1064→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1065→Module not found: Can't resolve './BackButton'
+  1066→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1067→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1068→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1069→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1070→ [90m 10 |[39m
+  1071→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1072→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1073→
+  1074→
+  1075→
+  1076→Import traces:
+  1077→  Client Component Browser:
+  1078→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1079→    ./src/app/page.tsx [Client Component Browser]
+  1080→    ./src/app/page.tsx [Server Component]
+  1081→
+  1082→  Client Component SSR:
+  1083→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1084→    ./src/app/page.tsx [Client Component SSR]
+  1085→    ./src/app/page.tsx [Server Component]
+  1086→
+  1087→https://nextjs.org/docs/messages/module-not-found
+  1088→
+  1089→
+  1090→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1091→Module not found: Can't resolve './BackButton'
+  1092→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1093→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1094→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1095→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1096→ [90m 10 |[39m
+  1097→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1098→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1099→
+  1100→
+  1101→
+  1102→Import traces:
+  1103→  Client Component Browser:
+  1104→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1105→    ./src/app/page.tsx [Client Component Browser]
+  1106→    ./src/app/page.tsx [Server Component]
+  1107→
+  1108→  Client Component SSR:
+  1109→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1110→    ./src/app/page.tsx [Client Component SSR]
+  1111→    ./src/app/page.tsx [Server Component]
+  1112→
+  1113→https://nextjs.org/docs/messages/module-not-found
+  1114→
+  1115→
+  1116→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1117→Module not found: Can't resolve './BackButton'
+  1118→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1119→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1120→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1121→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1122→ [90m 10 |[39m
+  1123→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1124→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1125→
+  1126→
+  1127→
+  1128→Import traces:
+  1129→  Client Component Browser:
+  1130→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1131→    ./src/app/page.tsx [Client Component Browser]
+  1132→    ./src/app/page.tsx [Server Component]
+  1133→
+  1134→  Client Component SSR:
+  1135→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1136→    ./src/app/page.tsx [Client Component SSR]
+  1137→    ./src/app/page.tsx [Server Component]
+  1138→
+  1139→https://nextjs.org/docs/messages/module-not-found
+  1140→
+  1141→
+  1142→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1143→Module not found: Can't resolve './BackButton'
+  1144→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1145→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1146→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1147→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1148→ [90m 10 |[39m
+  1149→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1150→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1151→
+  1152→
+  1153→
+  1154→Import traces:
+  1155→  Client Component Browser:
+  1156→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1157→    ./src/app/page.tsx [Client Component Browser]
+  1158→    ./src/app/page.tsx [Server Component]
+  1159→
+  1160→  Client Component SSR:
+  1161→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1162→    ./src/app/page.tsx [Client Component SSR]
+  1163→    ./src/app/page.tsx [Server Component]
+  1164→
+  1165→https://nextjs.org/docs/messages/module-not-found
+  1166→
+  1167→
+  1168→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1169→Module not found: Can't resolve './BackButton'
+  1170→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1171→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1172→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1173→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1174→ [90m 10 |[39m
+  1175→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1176→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1177→
+  1178→
+  1179→
+  1180→Import traces:
+  1181→  Client Component Browser:
+  1182→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1183→    ./src/app/page.tsx [Client Component Browser]
+  1184→    ./src/app/page.tsx [Server Component]
+  1185→
+  1186→  Client Component SSR:
+  1187→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1188→    ./src/app/page.tsx [Client Component SSR]
+  1189→    ./src/app/page.tsx [Server Component]
+  1190→
+  1191→https://nextjs.org/docs/messages/module-not-found
+  1192→
+  1193→
+  1194→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1195→Module not found: Can't resolve './BackButton'
+  1196→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1197→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1198→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1199→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1200→ [90m 10 |[39m
+  1201→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1202→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1203→
+  1204→
+  1205→
+  1206→Import traces:
+  1207→  Client Component Browser:
+  1208→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1209→    ./src/app/page.tsx [Client Component Browser]
+  1210→    ./src/app/page.tsx [Server Component]
+  1211→
+  1212→  Client Component SSR:
+  1213→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1214→    ./src/app/page.tsx [Client Component SSR]
+  1215→    ./src/app/page.tsx [Server Component]
+  1216→
+  1217→https://nextjs.org/docs/messages/module-not-found
+  1218→
+  1219→
+  1220→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1221→Module not found: Can't resolve './BackButton'
+  1222→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1223→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1224→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1225→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1226→ [90m 10 |[39m
+  1227→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1228→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1229→
+  1230→
+  1231→
+  1232→Import traces:
+  1233→  Client Component Browser:
+  1234→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1235→    ./src/app/page.tsx [Client Component Browser]
+  1236→    ./src/app/page.tsx [Server Component]
+  1237→
+  1238→  Client Component SSR:
+  1239→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1240→    ./src/app/page.tsx [Client Component SSR]
+  1241→    ./src/app/page.tsx [Server Component]
+  1242→
+  1243→https://nextjs.org/docs/messages/module-not-found
+  1244→
+  1245→
+  1246→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1247→Module not found: Can't resolve './BackButton'
+  1248→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1249→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1250→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1251→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1252→ [90m 10 |[39m
+  1253→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1254→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1255→
+  1256→
+  1257→
+  1258→Import traces:
+  1259→  Client Component Browser:
+  1260→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1261→    ./src/app/page.tsx [Client Component Browser]
+  1262→    ./src/app/page.tsx [Server Component]
+  1263→
+  1264→  Client Component SSR:
+  1265→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1266→    ./src/app/page.tsx [Client Component SSR]
+  1267→    ./src/app/page.tsx [Server Component]
+  1268→
+  1269→https://nextjs.org/docs/messages/module-not-found
+  1270→
+  1271→
+  1272→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1273→Module not found: Can't resolve './BackButton'
+  1274→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1275→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1276→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1277→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1278→ [90m 10 |[39m
+  1279→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1280→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1281→
+  1282→
+  1283→
+  1284→Import traces:
+  1285→  Client Component Browser:
+  1286→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1287→    ./src/app/page.tsx [Client Component Browser]
+  1288→    ./src/app/page.tsx [Server Component]
+  1289→
+  1290→  Client Component SSR:
+  1291→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1292→    ./src/app/page.tsx [Client Component SSR]
+  1293→    ./src/app/page.tsx [Server Component]
+  1294→
+  1295→https://nextjs.org/docs/messages/module-not-found
+  1296→
+  1297→
+  1298→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1299→Module not found: Can't resolve './BackButton'
+  1300→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1301→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1302→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1303→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1304→ [90m 10 |[39m
+  1305→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1306→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1307→
+  1308→
+  1309→
+  1310→Import traces:
+  1311→  Client Component Browser:
+  1312→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1313→    ./src/app/page.tsx [Client Component Browser]
+  1314→    ./src/app/page.tsx [Server Component]
+  1315→
+  1316→  Client Component SSR:
+  1317→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1318→    ./src/app/page.tsx [Client Component SSR]
+  1319→    ./src/app/page.tsx [Server Component]
+  1320→
+  1321→https://nextjs.org/docs/messages/module-not-found
+  1322→
+  1323→
+  1324→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1325→Module not found: Can't resolve './BackButton'
+  1326→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1327→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1328→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1329→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1330→ [90m 10 |[39m
+  1331→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1332→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1333→
+  1334→
+  1335→
+  1336→Import traces:
+  1337→  Client Component Browser:
+  1338→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1339→    ./src/app/page.tsx [Client Component Browser]
+  1340→    ./src/app/page.tsx [Server Component]
+  1341→
+  1342→  Client Component SSR:
+  1343→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1344→    ./src/app/page.tsx [Client Component SSR]
+  1345→    ./src/app/page.tsx [Server Component]
+  1346→
+  1347→https://nextjs.org/docs/messages/module-not-found
+  1348→
+  1349→
+  1350→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1351→Module not found: Can't resolve './BackButton'
+  1352→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1353→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1354→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1355→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1356→ [90m 10 |[39m
+  1357→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1358→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1359→
+  1360→
+  1361→
+  1362→Import traces:
+  1363→  Client Component Browser:
+  1364→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1365→    ./src/app/page.tsx [Client Component Browser]
+  1366→    ./src/app/page.tsx [Server Component]
+  1367→
+  1368→  Client Component SSR:
+  1369→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1370→    ./src/app/page.tsx [Client Component SSR]
+  1371→    ./src/app/page.tsx [Server Component]
+  1372→
+  1373→https://nextjs.org/docs/messages/module-not-found
+  1374→
+  1375→
+  1376→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1377→Module not found: Can't resolve './BackButton'
+  1378→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1379→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1380→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1381→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1382→ [90m 10 |[39m
+  1383→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1384→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1385→
+  1386→
+  1387→
+  1388→Import traces:
+  1389→  Client Component Browser:
+  1390→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1391→    ./src/app/page.tsx [Client Component Browser]
+  1392→    ./src/app/page.tsx [Server Component]
+  1393→
+  1394→  Client Component SSR:
+  1395→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1396→    ./src/app/page.tsx [Client Component SSR]
+  1397→    ./src/app/page.tsx [Server Component]
+  1398→
+  1399→https://nextjs.org/docs/messages/module-not-found
+  1400→
+  1401→
+  1402→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1403→Module not found: Can't resolve './BackButton'
+  1404→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1405→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1406→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1407→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1408→ [90m 10 |[39m
+  1409→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1410→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1411→
+  1412→
+  1413→
+  1414→Import traces:
+  1415→  Client Component Browser:
+  1416→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1417→    ./src/app/page.tsx [Client Component Browser]
+  1418→    ./src/app/page.tsx [Server Component]
+  1419→
+  1420→  Client Component SSR:
+  1421→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1422→    ./src/app/page.tsx [Client Component SSR]
+  1423→    ./src/app/page.tsx [Server Component]
+  1424→
+  1425→https://nextjs.org/docs/messages/module-not-found
+  1426→
+  1427→
+  1428→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1429→Module not found: Can't resolve './BackButton'
+  1430→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1431→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1432→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1433→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1434→ [90m 10 |[39m
+  1435→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1436→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1437→
+  1438→
+  1439→
+  1440→Import traces:
+  1441→  Client Component Browser:
+  1442→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1443→    ./src/app/page.tsx [Client Component Browser]
+  1444→    ./src/app/page.tsx [Server Component]
+  1445→
+  1446→  Client Component SSR:
+  1447→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1448→    ./src/app/page.tsx [Client Component SSR]
+  1449→    ./src/app/page.tsx [Server Component]
+  1450→
+  1451→https://nextjs.org/docs/messages/module-not-found
+  1452→
+  1453→
+  1454→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1455→Module not found: Can't resolve './BackButton'
+  1456→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1457→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1458→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1459→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1460→ [90m 10 |[39m
+  1461→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1462→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1463→
+  1464→
+  1465→
+  1466→Import traces:
+  1467→  Client Component Browser:
+  1468→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1469→    ./src/app/page.tsx [Client Component Browser]
+  1470→    ./src/app/page.tsx [Server Component]
+  1471→
+  1472→  Client Component SSR:
+  1473→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1474→    ./src/app/page.tsx [Client Component SSR]
+  1475→    ./src/app/page.tsx [Server Component]
+  1476→
+  1477→https://nextjs.org/docs/messages/module-not-found
+  1478→
+  1479→
+  1480→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1481→Module not found: Can't resolve './BackButton'
+  1482→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1483→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1484→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1485→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1486→ [90m 10 |[39m
+  1487→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1488→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1489→
+  1490→
+  1491→
+  1492→Import traces:
+  1493→  Client Component Browser:
+  1494→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1495→    ./src/app/page.tsx [Client Component Browser]
+  1496→    ./src/app/page.tsx [Server Component]
+  1497→
+  1498→  Client Component SSR:
+  1499→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1500→    ./src/app/page.tsx [Client Component SSR]
+  1501→    ./src/app/page.tsx [Server Component]
+  1502→
+  1503→https://nextjs.org/docs/messages/module-not-found
+  1504→
+  1505→
+  1506→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1507→Module not found: Can't resolve './BackButton'
+  1508→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1509→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1510→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1511→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1512→ [90m 10 |[39m
+  1513→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1514→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1515→
+  1516→
+  1517→
+  1518→Import traces:
+  1519→  Client Component Browser:
+  1520→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1521→    ./src/app/page.tsx [Client Component Browser]
+  1522→    ./src/app/page.tsx [Server Component]
+  1523→
+  1524→  Client Component SSR:
+  1525→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1526→    ./src/app/page.tsx [Client Component SSR]
+  1527→    ./src/app/page.tsx [Server Component]
+  1528→
+  1529→https://nextjs.org/docs/messages/module-not-found
+  1530→
+  1531→
+  1532→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1533→Module not found: Can't resolve './BackButton'
+  1534→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1535→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1536→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1537→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1538→ [90m 10 |[39m
+  1539→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1540→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1541→
+  1542→
+  1543→
+  1544→Import traces:
+  1545→  Client Component Browser:
+  1546→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1547→    ./src/app/page.tsx [Client Component Browser]
+  1548→    ./src/app/page.tsx [Server Component]
+  1549→
+  1550→  Client Component SSR:
+  1551→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1552→    ./src/app/page.tsx [Client Component SSR]
+  1553→    ./src/app/page.tsx [Server Component]
+  1554→
+  1555→https://nextjs.org/docs/messages/module-not-found
+  1556→
+  1557→
+  1558→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1559→Module not found: Can't resolve './BackButton'
+  1560→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1561→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1562→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1563→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1564→ [90m 10 |[39m
+  1565→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1566→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1567→
+  1568→
+  1569→
+  1570→Import traces:
+  1571→  Client Component Browser:
+  1572→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1573→    ./src/app/page.tsx [Client Component Browser]
+  1574→    ./src/app/page.tsx [Server Component]
+  1575→
+  1576→  Client Component SSR:
+  1577→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1578→    ./src/app/page.tsx [Client Component SSR]
+  1579→    ./src/app/page.tsx [Server Component]
+  1580→
+  1581→https://nextjs.org/docs/messages/module-not-found
+  1582→
+  1583→
+  1584→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1585→Module not found: Can't resolve './BackButton'
+  1586→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1587→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1588→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1589→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1590→ [90m 10 |[39m
+  1591→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1592→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1593→
+  1594→
+  1595→
+  1596→Import traces:
+  1597→  Client Component Browser:
+  1598→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1599→    ./src/app/page.tsx [Client Component Browser]
+  1600→    ./src/app/page.tsx [Server Component]
+  1601→
+  1602→  Client Component SSR:
+  1603→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1604→    ./src/app/page.tsx [Client Component SSR]
+  1605→    ./src/app/page.tsx [Server Component]
+  1606→
+  1607→https://nextjs.org/docs/messages/module-not-found
+  1608→
+  1609→
+  1610→✓ Compiled in 160ms
+  1611→⚠ Cross origin request detected from preview-chat-d8b0c09e-6470-4b5b-bc86-9c6def0adb52.space-z.ai to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+  1612→Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+  1613→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1614→Module not found: Can't resolve './BackButton'
+  1615→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1616→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1617→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1618→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1619→ [90m 10 |[39m
+  1620→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1621→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1622→
+  1623→
+  1624→
+  1625→Import traces:
+  1626→  Client Component Browser:
+  1627→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1628→    ./src/app/page.tsx [Client Component Browser]
+  1629→    ./src/app/page.tsx [Server Component]
+  1630→
+  1631→  Client Component SSR:
+  1632→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1633→    ./src/app/page.tsx [Client Component SSR]
+  1634→    ./src/app/page.tsx [Server Component]
+  1635→
+  1636→https://nextjs.org/docs/messages/module-not-found
+  1637→
+  1638→
+  1639→ GET / 500 in 823ms (compile: 740ms, render: 83ms)
+  1640→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1641→Module not found: Can't resolve './BackButton'
+  1642→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1643→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1644→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1645→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1646→ [90m 10 |[39m
+  1647→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1648→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1649→
+  1650→
+  1651→
+  1652→Import traces:
+  1653→  Client Component Browser:
+  1654→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1655→    ./src/app/page.tsx [Client Component Browser]
+  1656→    ./src/app/page.tsx [Server Component]
+  1657→
+  1658→  Client Component SSR:
+  1659→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1660→    ./src/app/page.tsx [Client Component SSR]
+  1661→    ./src/app/page.tsx [Server Component]
+  1662→
+  1663→https://nextjs.org/docs/messages/module-not-found
+  1664→
+  1665→
+  1666→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1667→Module not found: Can't resolve './BackButton'
+  1668→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1669→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1670→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1671→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1672→ [90m 10 |[39m
+  1673→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1674→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1675→
+  1676→
+  1677→
+  1678→Import traces:
+  1679→  Client Component Browser:
+  1680→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1681→    ./src/app/page.tsx [Client Component Browser]
+  1682→    ./src/app/page.tsx [Server Component]
+  1683→
+  1684→  Client Component SSR:
+  1685→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1686→    ./src/app/page.tsx [Client Component SSR]
+  1687→    ./src/app/page.tsx [Server Component]
+  1688→
+  1689→https://nextjs.org/docs/messages/module-not-found
+  1690→
+  1691→
+  1692→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1693→Module not found: Can't resolve './BackButton'
+  1694→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1695→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1696→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1697→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1698→ [90m 10 |[39m
+  1699→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1700→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1701→
+  1702→
+  1703→
+  1704→Import traces:
+  1705→  Client Component Browser:
+  1706→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1707→    ./src/app/page.tsx [Client Component Browser]
+  1708→    ./src/app/page.tsx [Server Component]
+  1709→
+  1710→  Client Component SSR:
+  1711→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1712→    ./src/app/page.tsx [Client Component SSR]
+  1713→    ./src/app/page.tsx [Server Component]
+  1714→
+  1715→https://nextjs.org/docs/messages/module-not-found
+  1716→
+  1717→
+  1718→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1719→Module not found: Can't resolve './BackButton'
+  1720→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1721→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1722→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1723→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1724→ [90m 10 |[39m
+  1725→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1726→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1727→
+  1728→
+  1729→
+  1730→Import traces:
+  1731→  Client Component Browser:
+  1732→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1733→    ./src/app/page.tsx [Client Component Browser]
+  1734→    ./src/app/page.tsx [Server Component]
+  1735→
+  1736→  Client Component SSR:
+  1737→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1738→    ./src/app/page.tsx [Client Component SSR]
+  1739→    ./src/app/page.tsx [Server Component]
+  1740→
+  1741→https://nextjs.org/docs/messages/module-not-found
+  1742→
+  1743→
+  1744→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1745→Module not found: Can't resolve './BackButton'
+  1746→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1747→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1748→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1749→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1750→ [90m 10 |[39m
+  1751→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1752→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1753→
+  1754→
+  1755→
+  1756→Import traces:
+  1757→  Client Component Browser:
+  1758→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1759→    ./src/app/page.tsx [Client Component Browser]
+  1760→    ./src/app/page.tsx [Server Component]
+  1761→
+  1762→  Client Component SSR:
+  1763→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1764→    ./src/app/page.tsx [Client Component SSR]
+  1765→    ./src/app/page.tsx [Server Component]
+  1766→
+  1767→https://nextjs.org/docs/messages/module-not-found
+  1768→
+  1769→
+  1770→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1771→Module not found: Can't resolve './BackButton'
+  1772→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1773→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1774→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1775→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1776→ [90m 10 |[39m
+  1777→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1778→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1779→
+  1780→
+  1781→
+  1782→Import traces:
+  1783→  Client Component Browser:
+  1784→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1785→    ./src/app/page.tsx [Client Component Browser]
+  1786→    ./src/app/page.tsx [Server Component]
+  1787→
+  1788→  Client Component SSR:
+  1789→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1790→    ./src/app/page.tsx [Client Component SSR]
+  1791→    ./src/app/page.tsx [Server Component]
+  1792→
+  1793→https://nextjs.org/docs/messages/module-not-found
+  1794→
+  1795→
+  1796→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1797→Module not found: Can't resolve './BackButton'
+  1798→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1799→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1800→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1801→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1802→ [90m 10 |[39m
+  1803→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1804→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1805→
+  1806→
+  1807→
+  1808→Import traces:
+  1809→  Client Component Browser:
+  1810→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1811→    ./src/app/page.tsx [Client Component Browser]
+  1812→    ./src/app/page.tsx [Server Component]
+  1813→
+  1814→  Client Component SSR:
+  1815→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1816→    ./src/app/page.tsx [Client Component SSR]
+  1817→    ./src/app/page.tsx [Server Component]
+  1818→
+  1819→https://nextjs.org/docs/messages/module-not-found
+  1820→
+  1821→
+  1822→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1823→Module not found: Can't resolve './BackButton'
+  1824→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1825→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1826→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1827→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1828→ [90m 10 |[39m
+  1829→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1830→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1831→
+  1832→
+  1833→
+  1834→Import traces:
+  1835→  Client Component Browser:
+  1836→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1837→    ./src/app/page.tsx [Client Component Browser]
+  1838→    ./src/app/page.tsx [Server Component]
+  1839→
+  1840→  Client Component SSR:
+  1841→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1842→    ./src/app/page.tsx [Client Component SSR]
+  1843→    ./src/app/page.tsx [Server Component]
+  1844→
+  1845→https://nextjs.org/docs/messages/module-not-found
+  1846→
+  1847→
+  1848→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1849→Module not found: Can't resolve './BackButton'
+  1850→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1851→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1852→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1853→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1854→ [90m 10 |[39m
+  1855→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1856→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1857→
+  1858→
+  1859→
+  1860→Import traces:
+  1861→  Client Component Browser:
+  1862→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1863→    ./src/app/page.tsx [Client Component Browser]
+  1864→    ./src/app/page.tsx [Server Component]
+  1865→
+  1866→  Client Component SSR:
+  1867→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1868→    ./src/app/page.tsx [Client Component SSR]
+  1869→    ./src/app/page.tsx [Server Component]
+  1870→
+  1871→https://nextjs.org/docs/messages/module-not-found
+  1872→
+  1873→
+  1874→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1875→Module not found: Can't resolve './BackButton'
+  1876→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1877→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1878→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1879→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1880→ [90m 10 |[39m
+  1881→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1882→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1883→
+  1884→
+  1885→
+  1886→Import traces:
+  1887→  Client Component Browser:
+  1888→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1889→    ./src/app/page.tsx [Client Component Browser]
+  1890→    ./src/app/page.tsx [Server Component]
+  1891→
+  1892→  Client Component SSR:
+  1893→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1894→    ./src/app/page.tsx [Client Component SSR]
+  1895→    ./src/app/page.tsx [Server Component]
+  1896→
+  1897→https://nextjs.org/docs/messages/module-not-found
+  1898→
+  1899→
+  1900→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1901→Module not found: Can't resolve './BackButton'
+  1902→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1903→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1904→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1905→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1906→ [90m 10 |[39m
+  1907→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1908→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1909→
+  1910→
+  1911→
+  1912→Import traces:
+  1913→  Client Component Browser:
+  1914→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1915→    ./src/app/page.tsx [Client Component Browser]
+  1916→    ./src/app/page.tsx [Server Component]
+  1917→
+  1918→  Client Component SSR:
+  1919→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1920→    ./src/app/page.tsx [Client Component SSR]
+  1921→    ./src/app/page.tsx [Server Component]
+  1922→
+  1923→https://nextjs.org/docs/messages/module-not-found
+  1924→
+  1925→
+  1926→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1927→Module not found: Can't resolve './BackButton'
+  1928→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1929→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1930→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1931→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1932→ [90m 10 |[39m
+  1933→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1934→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1935→
+  1936→
+  1937→
+  1938→Import traces:
+  1939→  Client Component Browser:
+  1940→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1941→    ./src/app/page.tsx [Client Component Browser]
+  1942→    ./src/app/page.tsx [Server Component]
+  1943→
+  1944→  Client Component SSR:
+  1945→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1946→    ./src/app/page.tsx [Client Component SSR]
+  1947→    ./src/app/page.tsx [Server Component]
+  1948→
+  1949→https://nextjs.org/docs/messages/module-not-found
+  1950→
+  1951→
+  1952→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1953→Module not found: Can't resolve './BackButton'
+  1954→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1955→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1956→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1957→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1958→ [90m 10 |[39m
+  1959→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1960→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1961→
+  1962→
+  1963→
+  1964→Import traces:
+  1965→  Client Component Browser:
+  1966→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1967→    ./src/app/page.tsx [Client Component Browser]
+  1968→    ./src/app/page.tsx [Server Component]
+  1969→
+  1970→  Client Component SSR:
+  1971→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1972→    ./src/app/page.tsx [Client Component SSR]
+  1973→    ./src/app/page.tsx [Server Component]
+  1974→
+  1975→https://nextjs.org/docs/messages/module-not-found
+  1976→
+  1977→
+  1978→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  1979→Module not found: Can't resolve './BackButton'
+  1980→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  1981→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  1982→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  1983→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  1984→ [90m 10 |[39m
+  1985→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  1986→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  1987→
+  1988→
+  1989→
+  1990→Import traces:
+  1991→  Client Component Browser:
+  1992→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  1993→    ./src/app/page.tsx [Client Component Browser]
+  1994→    ./src/app/page.tsx [Server Component]
+  1995→
+  1996→  Client Component SSR:
+  1997→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  1998→    ./src/app/page.tsx [Client Component SSR]
+  1999→    ./src/app/page.tsx [Server Component]
+  2000→
+  2001→https://nextjs.org/docs/messages/module-not-found
+  2002→
+  2003→
+  2004→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  2005→Module not found: Can't resolve './BackButton'
+  2006→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  2007→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  2008→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+  2009→ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+  2010→ [90m 10 |[39m
+  2011→ [90m 11 |[39m [36mexport[39m [36mfunction[39m [33mDashboard[39m() {
+  2012→ [90m 12 |[39m   [36mconst[39m { currentView } [33m=[39m useNavigation()[33m;[39m[0m
+  2013→
+  2014→
+  2015→
+  2016→Import traces:
+  2017→  Client Component Browser:
+  2018→    ./src/components/dashboard/Dashboard.tsx [Client Component Browser]
+  2019→    ./src/app/page.tsx [Client Component Browser]
+  2020→    ./src/app/page.tsx [Server Component]
+  2021→
+  2022→  Client Component SSR:
+  2023→    ./src/components/dashboard/Dashboard.tsx [Client Component SSR]
+  2024→    ./src/app/page.tsx [Client Component SSR]
+  2025→    ./src/app/page.tsx [Server Component]
+  2026→
+  2027→https://nextjs.org/docs/messages/module-not-found
+  2028→
+  2029→
+  2030→⨯ ./src/components/dashboard/Dashboard.tsx:9:1
+  2031→Module not found: Can't resolve './BackButton'
+  2032→[0m [90m  7 |[39m [36mimport[39m { [33mContratosView[39m } [36mfrom[39m [32m'@/components/views/ContratosView'[39m[33m;[39m
+  2033→ [90m  8 |[39m [36mimport[39m { [33mActionButtons[39m } [36mfrom[39m [32m'./ActionButtons'[39m[33m;[39m
+  2034→[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mBackButton[39m } [36mfrom[39m [32m'./BackButton'[39m[33m;[39m
+
+[showing lines 35-2034 of 2322; use offset=2035 with limit to continue reading]

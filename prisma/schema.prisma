@@ -30,3 +30,34 @@ model Post {
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 }
+
+model Contratista {
+  id                        String    @id @default(cuid())
+  nombreEmpresa             String
+  nacionalidad              String
+  organismoSubordinacion    String?
+  domicilioLegalCalle       String?
+  municipio                 String?
+  provincia                 String?
+  codigoReeup               String?   @unique
+  codigoNit                 String?   @unique
+  cuentaBancariaCup         String?
+  bancoNombre               String?
+  bancoAgencia              String?
+  bancoDireccion            String?
+  representanteLegalNombre  String?
+  representanteLegalCargo   String?
+  resolucionAutorizacion    String?
+  fechaResolucion           DateTime?
+  directorGeneralNombre     String?
+  directorGeneralCargo      String?
+  telefonoContacto          String?
+  emailContacto             String?
+  estadoActivo              Boolean   @default(true)
+  fechaCreacion             DateTime  @default(now())
+  fechaActualizacion        DateTime  @updatedAt
+  observaciones             String?
+
+  @@index([provincia])
+  @@map("contratistas")
+}
