@@ -15,11 +15,10 @@ export async function GET(request: NextRequest) {
       estadoActivo: true,
     };
 
-    // Filtro por búsqueda (nombre de empresa)
+    // Filtro por búsqueda (nombre de empresa) - SQLite no soporta mode: insensitive
     if (busqueda) {
       where.nombreEmpresa = {
         contains: busqueda,
-        mode: 'insensitive',
       };
     }
 
@@ -27,7 +26,6 @@ export async function GET(request: NextRequest) {
     if (municipio) {
       where.municipio = {
         contains: municipio,
-        mode: 'insensitive',
       };
     }
 
@@ -35,7 +33,6 @@ export async function GET(request: NextRequest) {
     if (provincia) {
       where.provincia = {
         contains: provincia,
-        mode: 'insensitive',
       };
     }
 

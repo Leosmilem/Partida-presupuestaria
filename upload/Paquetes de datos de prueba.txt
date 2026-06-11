@@ -1,0 +1,131 @@
+[
+    {
+        "nombre_empresa": "Empresa Constructora S.A.",
+        "nacionalidad": "cubana",
+        "organismo_subordinacion": "Grupo Empresarial Construccional",
+        "domicilio_legal_calle": "Avenida 56, Calle 34",
+        "municipio": "Havana",
+        "provincia": "La Habana",
+        "codigo_reeup": "123-0-12345",
+        "cuenta_bancaria_cup": "08765432109876543",
+        "banco_nombre": "BANCO POPULAR CUBANO",
+        "banco_agencia": "256",
+        "representante_legal_nombre": "Juan Pérez",
+        "representante_legal_cargo": "Director Ejecutivo",
+        "resolucion_autorizacion": "100",
+        "fecha_resolucion": "2023-04-15",
+        "director_general_nombre": "Maria Rodríguez",
+        "director_general_cargo": "Gerente General",
+        "telefono_contacto": "+1234567890",
+        "email_contacto": "juan.perez@example.com"
+    },
+    {
+        "nombre_empresa": "Empresa Ingeniería S.A.",
+        "nacionalidad": "mexicana",
+        "organismo_subordinacion": "Grupo Empresarial Innovador",
+        "domicilio_legal_calle": "Calle 12, Avenida 34",
+        "municipio": "Ciudad de México",
+        "provincia": "Mexico D.F.",
+        "codigo_reeup": "567-0-65432",
+        "cuenta_bancaria_cup": "09876543210987653",
+        "banco_nombre": "BANCO INTERBANCARIO DE MEXICO",
+        "banco_agencia": "365",
+        "representante_legal_nombre": "Carlos López",
+        "representante_legal_cargo": "Director General",
+        "resolucion_autorizacion": "200",
+        "fecha_resolucion": "2023-04-16",
+        "director_general_nombre": "Ana Martinez",
+        "director_general_cargo": "Gerente de Proyectos",
+        "telefono_contacto": "+2345678901",
+        "email_contacto": "carlos.lopez@example.com"
+    }
+]
+
+
+[
+    {
+        "nombre_empresa": "Empresa Capital S.A.",
+        "nacionalidad": "venezolana",
+        "organismo_subordinacion": "Grupo Empresarial Financiero",
+        "domicilio_legal_calle": "Avenida 78, Calle 56",
+        "municipio": "Caracas",
+        "provincia": "Distrito Capital",
+        "codigo_reeup": "234-0-23456",
+        "cuenta_bancaria_cup": "10987654321098764",
+        "banco_nombre": "BANCO DE VENEZUELA",
+        "banco_agencia": "567",
+        "representante_legal_nombre": "Pedro Rodríguez",
+        "representante_legal_cargo": "Presidente Ejecutivo",
+        "resolucion_autorizacion": "101",
+        "fecha_resolucion": "2023-04-17",
+        "director_general_nombre": "Luisa Martinez",
+        "director_general_cargo": "Gerente de Inversiónes",
+        "telefono_contacto": "+3456789012",
+        "email_contacto": "pedro.rodriguez@example.com"
+    },
+    {
+        "nombre_empresa": "Empresa Estrategia S.A.",
+        "nacionalidad": "colombiana",
+        "organismo_subordinacion": "Grupo Empresarial de Negocios",
+        "domicilio_legal_calle": "Calle 45, Avenida 67",
+        "municipio": "Bogotá",
+        "provincia": "Santander",
+        "codigo_reeup": "345-0-34567",
+        "cuenta_bancaria_cup": "12987654321098765",
+        "banco_nombre": "BANCO DE COLOMBIA",
+        "banco_agencia": "678",
+        "representante_legal_nombre": "Julio Pérez",
+        "representante_legal_cargo": "Director de Operaciones",
+        "resolucion_autorizacion": "102",
+        "fecha_resolucion": "2023-04-18",
+        "director_general_nombre": "Sofía Rodríguez",
+        "director_general_cargo": "Gerente Financiero",
+        "telefono_contacto": "+4567890123",
+        "email_contacto": "julio.perez@example.com"
+    }
+]
+
+
+
+[
+    {
+        "nombre_empresa": "Empresa Innovadora S.A.",
+        "nacionalidad": "puerto rican",
+        "organismo_subordinacion": "Grupo Empresarial de Tecnología",
+        "domicilio_legal_calle": "Avenida 90, Calle 78",
+        "municipio": "San Juan",
+        "provincia": "Puerto Rico",
+        "codigo_reeup": "456-0-45678",
+        "cuenta_bancaria_cup": "13987654321098766",
+        "banco_nombre": "BANCO POPULAR DE PUERTO RICO",
+        "banco_agencia": "789",
+        "representante_legal_nombre": "Rafael López",
+        "representante_legal_cargo": "Director de Proyectos",
+        "resolucion_autorizacion": "103",
+        "fecha_resolucion": "2023-04-19",
+        "director_general_nombre": "María Rodríguez",
+        "director_general_cargo": "Gerente General",
+        "telefono_contacto": "+5678901234",
+        "email_contacto": "rafael.lopez@example.com"
+    },
+    {
+        "nombre_empresa": "Empresa Estrategia S.A.",
+        "nacionalidad": "nicaragüense",
+        "organismo_subordinacion": "Grupo Empresarial de Negocios",
+        "domicilio_legal_calle": "Calle 56, Avenida 45",
+        "municipio": "Managua",
+        "provincia": "Boaco",
+        "codigo_reeup": "567-0-56789",
+        "cuenta_bancaria_cup": "14987654321098767",
+        "banco_nombre": "BANCO DE NICARAGUA",
+        "banco_agencia": "890",
+        "representante_legal_nombre": "Juan Rodríguez",
+        "representante_legal_cargo": "Director de Operaciones",
+        "resolucion_autorizacion": "104",
+        "fecha_resolucion": "2023-04-20",
+        "director_general_nombre": "Luisa Martinez",
+        "director_general_cargo": "Gerente Financiero",
+        "telefono_contacto": "+6789012345",
+        "email_contacto": "juan.rodriguez@example.com"
+    }
+]

@@ -186,3 +186,36 @@ Stage Summary:
 - Validaciones extras implementadas y verificadas
 - Banco es ahora un dropdown con opciones predefinidas
 - Todas las validaciones funcionan correctamente con Agent Browser
+
+---
+Task ID: 11
+Agent: Main Agent
+Task: Desarrollar vista de Constructores igual que Clientes
+
+Work Log:
+- Creé modelo `Constructor` en Prisma schema (idéntico a Contratista)
+- Ejecuté `bun run db:push` para sincronizar la base de datos
+- Definí tipos TypeScript para Constructor
+- Creé APIs REST completas en `/api/constructores/`:
+  - GET, POST, PUT, DELETE con las mismas validaciones
+  - Corregí uso de `mode: 'insensitive'` (no soportado en SQLite)
+  - Usé bracket notation `db['constructor']` porque es palabra reservada
+- Creé contexto `ConstructoresContext` con estado global
+- Creé componentes modulares:
+  - `ConstructoresView.tsx`: Vista principal con lista
+  - `ConstructorCard.tsx`: Tarjeta con estilo verde
+  - `SearchBar.tsx`: Búsqueda y filtros
+  - `ConstructorDetails.tsx`: Vista detallada
+  - `ConstructorForm.tsx`: Formulario con validaciones (16 dígitos, banco select, 8 dígitos teléfono)
+- Creé script `scripts/seed.ts` para poblar la base de datos
+- Ejecuté el script: eliminó datos existentes e insertó:
+  - 4 constructores
+  - 2 clientes
+- Corregí APIs de clientes eliminando `mode: 'insensitive'`
+
+Stage Summary:
+- Vista de Constructores 100% funcional (misma estructura que Clientes)
+- Base de datos poblada con datos de prueba
+- APIs corregidas para SQLite
+- Colores diferenciados: Clientes (azul), Constructores (verde)
+- Todas las validaciones implementadas en ambos formularios
