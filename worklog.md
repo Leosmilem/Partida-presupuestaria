@@ -113,3 +113,23 @@ Stage Summary:
 - Aplicación 100% funcional
 - Todos los elementos visibles y operativos
 - Sin errores de lint ni runtime
+
+---
+Task ID: 8
+Agent: Main Agent
+Task: Aplicar cambios solicitados por usuario
+
+Work Log:
+- Eliminé el título "Dashboard" y el hero placeholder del Dashboard.tsx
+- Ahora solo se muestran los 3 botones de acción en la vista principal
+- Modifiqué el layout en page.tsx para usar h-screen en lugar de min-h-screen
+- Moví el Footer dentro del main para que el sidebar llegue hasta el final de la pantalla
+- Agregué funcionalidad de historial en NavigationContext (previousView, goBack)
+- Creé el componente BackButton.tsx que aparece en vistas secundarias
+- Actualicé los tipos en types/index.ts para soportar goBack
+
+Stage Summary:
+- Vista principal limpia con solo los 3 botones de acción
+- Sidebar se extiende hasta el final de la pantalla
+- Botón "Volver" funcional en todas las vistas secundarias
+- Todos los cambios verificados con Agent Browser

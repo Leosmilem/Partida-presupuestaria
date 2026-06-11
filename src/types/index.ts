@@ -7,12 +7,14 @@ export interface NavigationState {
   activeSidebarOption: SidebarOption;
   currentView: ContentView;
   sidebarCollapsed: boolean;
+  previousView: ContentView | null;
 }
 
 export interface NavigationContextType extends NavigationState {
   setActiveSidebarOption: (option: SidebarOption) => void;
   setCurrentView: (view: ContentView) => void;
   toggleSidebar: () => void;
+  goBack: () => void;
 }
 
 export interface UserInfo {

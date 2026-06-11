@@ -11,28 +11,41 @@ interface NavigationProviderProps {
 
 export function NavigationProvider({ children }: NavigationProviderProps) {
   const [activeSidebarOption, setActiveSidebarOption] = useState<SidebarOption>('dashboard');
-  const [currentView, setCurrentView] = useState<ContentView>('dashboard');
+  const [currentView, setCurrentViewState] = useState<ContentView>('dashboard');
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
+  const [previousView, setPreviousView] = useState<ContentView | null>(null);
 
   const handleSetActiveSidebarOption = useCallback((option: SidebarOption) => {
     setActiveSidebarOption(option);
   }, []);
 
   const handleSetCurrentView = useCallback((view: ContentView) => {
-    setCurrentView(view);
-  }, []);
+    setPreviousView(currentView);
+    setCurrentViewState(view);
+  }, [currentView]);
 
   const toggleSidebar = useCallback(() => {
     setSidebarCollapsed(prev => !prev);
   }, []);
 
+  const goBack = useCallback(() => {
+    if (previousView) {
+      setCurrentViewState(previousView);
+      setPreviousView(null);
+    } else {
+      setCurrentViewState('dashboard');
+    }
+  }, [previousView]);
+
   const value: NavigationContextType = {
     activeSidebarOption,
     currentView,
     sidebarCollapsed,
+    previousView,
     setActiveSidebarOption: handleSetActiveSidebarOption,
     setCurrentView: handleSetCurrentView,
     toggleSidebar,
+    goBack,
   };
 
   return (
