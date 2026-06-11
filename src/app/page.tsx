@@ -1,31 +1,30 @@
-'use client'
+'use client';
+
+import { NavigationProvider } from '@/contexts/NavigationContext';
+import { Sidebar, Header, Footer } from '@/components/layout';
+import { Dashboard } from '@/components/dashboard';
 
 export default function Home() {
   return (
-    <div style={{
-      display: 'flex',
-      flexDirection: 'column',
-      alignItems: 'center',
-      justifyContent: 'center',
-      minHeight: '100vh',
-      gap: '2rem',
-      padding: '1rem'
-    }}>
-      <div style={{
-        position: 'relative',
-        width: '6rem',
-        height: '6rem'
-      }}>
-        <img
-          src="/logo.svg"
-          alt="Z.ai Logo"
-          style={{
-            width: '100%',
-            height: '100%',
-            objectFit: 'contain'
-          }}
-        />
+    <NavigationProvider>
+      <div className="min-h-screen flex flex-col bg-gray-50">
+        {/* Header fijo en la parte superior */}
+        <Header />
+
+        {/* Contenedor principal con Sidebar y contenido */}
+        <div className="flex flex-1">
+          {/* Sidebar lateral */}
+          <Sidebar />
+
+          {/* Área de contenido principal */}
+          <main className="flex flex-col flex-1">
+            <Dashboard />
+          </main>
+        </div>
+
+        {/* Footer pegado al fondo */}
+        <Footer />
       </div>
-    </div>
-  )
+    </NavigationProvider>
+  );
 }
