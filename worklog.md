@@ -164,3 +164,25 @@ Stage Summary:
 - Navegación fluida entre lista, detalle y formulario
 - Búsqueda y filtros operativos
 - Verificado con Agent Browser: crear, ver, editar, volver funcionan correctamente
+
+---
+Task ID: 10
+Agent: Main Agent
+Task: Agregar validaciones extras al formulario de clientes
+
+Work Log:
+- Agregué validación de cuenta bancaria: exactamente 16 dígitos
+- Cambié campo "Nombre del banco" de texto a select con 3 opciones:
+  - Banco Popular de Ahorro
+  - Bandec
+  - Banco Metropolitano
+- Agregué validación de teléfono: mínimo 8 dígitos
+- Las validaciones solo aplican si el campo tiene valor (no son requeridos)
+- Los errores se limpian automáticamente al modificar el campo
+- Agregué componente FormSelect para campos de selección
+- Agregué placeholders informativos en los campos
+
+Stage Summary:
+- Validaciones extras implementadas y verificadas
+- Banco es ahora un dropdown con opciones predefinidas
+- Todas las validaciones funcionan correctamente con Agent Browser

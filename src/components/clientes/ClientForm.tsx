@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useMemo } from 'react';
+import React, { useState } from 'react';
 import { Cliente, ClienteFormData } from '@/types';
 import { ArrowLeft, Save, Building2 } from 'lucide-react';
 
@@ -10,6 +10,14 @@ interface ClientFormProps {
   onSave: (data: Partial<Cliente>) => Promise<boolean>;
   isLoading: boolean;
 }
+
+// Opciones de banco disponibles
+const BANCOS_OPTIONS = [
+  { value: '', label: 'Seleccione un banco' },
+  { value: 'Banco Popular de Ahorro', label: 'Banco Popular de Ahorro' },
+  { value: 'Bandec', label: 'Bandec' },
+  { value: 'Banco Metropolitano', label: 'Banco Metropolitano' },
+];
 
 const initialFormData: ClienteFormData = {
   nombreEmpresa: '',
@@ -40,6 +48,8 @@ interface FormErrors {
   nombreEmpresa?: string;
   nacionalidad?: string;
   emailContacto?: string;
+  cuentaBancariaCup?: string;
+  telefonoContacto?: string;
 }
 
 function getInitialFormData(cliente?: Cliente | null): ClienteFormData {
@@ -86,16 +96,35 @@ export function ClientForm({ cliente, onBack, onSave, isLoading }: ClientFormPro
   const validate = (): boolean => {
     const newErrors: FormErrors = {};
 
+    // Nombre de empresa requerido
     if (!formData.nombreEmpresa.trim()) {
       newErrors.nombreEmpresa = 'El nombre de empresa es requerido';
     }
 
+    // Nacionalidad requerida
     if (!formData.nacionalidad.trim()) {
       newErrors.nacionalidad = 'La nacionalidad es requerida';
     }
 
+    // Email formato válido
     if (formData.emailContacto && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.emailContacto)) {
       newErrors.emailContacto = 'El email no tiene un formato válido';
+    }
+
+    // Cuenta bancaria: 16 dígitos (si se proporciona)
+    if (formData.cuentaBancariaCup) {
+      const cuentaLimpia = formData.cuentaBancariaCup.replace(/\D/g, '');
+      if (cuentaLimpia.length !== 16) {
+        newErrors.cuentaBancariaCup = 'La cuenta bancaria debe tener exactamente 16 dígitos';
+      }
+    }
+
+    // Teléfono: mínimo 8 dígitos (si se proporciona)
+    if (formData.telefonoContacto) {
+      const telefonoLimpio = formData.telefonoContacto.replace(/\D/g, '');
+      if (telefonoLimpio.length < 8) {
+        newErrors.telefonoContacto = 'El teléfono debe tener al menos 8 dígitos';
+      }
     }
 
     setErrors(newErrors);
@@ -241,11 +270,14 @@ export function ClientForm({ cliente, onBack, onSave, isLoading }: ClientFormPro
             label="Cuenta bancaria CUP"
             value={formData.cuentaBancariaCup}
             onChange={(v) => handleChange('cuentaBancariaCup', v)}
+            error={errors.cuentaBancariaCup}
+            placeholder="16 dígitos"
           />
-          <FormField
+          <FormSelect
             label="Nombre del banco"
             value={formData.bancoNombre}
             onChange={(v) => handleChange('bancoNombre', v)}
+            options={BANCOS_OPTIONS}
           />
           <FormField
             label="Agencia"
@@ -303,6 +335,8 @@ export function ClientForm({ cliente, onBack, onSave, isLoading }: ClientFormPro
               label="Teléfono"
               value={formData.telefonoContacto}
               onChange={(v) => handleChange('telefonoContacto', v)}
+              error={errors.telefonoContacto}
+              placeholder="Mínimo 8 dígitos"
             />
             <FormField
               label="Email"
@@ -352,10 +386,11 @@ interface FormFieldProps {
   onChange: (value: string) => void;
   type?: string;
   error?: string;
+  placeholder?: string;
   className?: string;
 }
 
-function FormField({ label, value, onChange, type = 'text', error, className = '' }: FormFieldProps) {
+function FormField({ label, value, onChange, type = 'text', error, placeholder, className = '' }: FormFieldProps) {
   return (
     <div className={className}>
       <label className="block text-sm text-gray-600 mb-1">{label}</label>
@@ -363,9 +398,37 @@ function FormField({ label, value, onChange, type = 'text', error, className = '
         type={type}
         value={value}
         onChange={(e) => onChange(e.target.value)}
+        placeholder={placeholder}
         className={`w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 ${error ? 'border-red-500' : 'border-gray-300'}`}
       />
       {error && <p className="text-xs text-red-500 mt-1">{error}</p>}
+    </div>
+  );
+}
+
+interface FormSelectProps {
+  label: string;
+  value: string;
+  onChange: (value: string) => void;
+  options: { value: string; label: string }[];
+  className?: string;
+}
+
+function FormSelect({ label, value, onChange, options, className = '' }: FormSelectProps) {
+  return (
+    <div className={className}>
+      <label className="block text-sm text-gray-600 mb-1">{label}</label>
+      <select
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+        className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
+      >
+        {options.map((option) => (
+          <option key={option.value} value={option.value}>
+            {option.label}
+          </option>
+        ))}
+      </select>
     </div>
   );
 }
